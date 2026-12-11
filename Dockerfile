@@ -1,1 +1,1 @@
-FROM docker.io/adminer:6.3.1-standalone@sha256:7fee0b5a0992f5641b47d4dc788468dbf044fd0487a57500b349f135dbd65886
+FROM docker.io/adminer:6.3.1-standalone@sha256:f80d7046f15b716c3f04cd68a3572c649d26a6f1296784c038f4092bb6897ff7
